@@ -1,0 +1,7 @@
+Machine learning is a subset of artificial intelligence.
+
+Neural networks are inspired by the human brain.
+
+FastAPI is a modern Python backend framework.
+
+RAG stands for Retrieval-Augmented Generation.
